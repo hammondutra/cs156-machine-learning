@@ -1,0 +1,8 @@
+# Optional isolated environment for Session 22 (Python >= 3.10)
+numpy
+matplotlib
+jax
+optax
+dynamax
+jupyter
+ipykernel

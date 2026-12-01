@@ -246,6 +246,35 @@ The default script works offline with `numpy`, `pandas`, and `matplotlib`. The `
 **References:** [Hugging Face SetFit](https://huggingface.co/docs/setfit/index); [SetFit SST-2 dataset](https://huggingface.co/datasets/SetFit/sst2); [AgentDojo](https://github.com/ethz-spylab/agentdojo); De Cock (2011) / [Ames Housing CSV](https://github.com/knaat/Ames-housing/blob/main/train.csv). Source: submitted *CS156 Session 21 PCW*, 19 November 2026.
 
 
+### Session 22 — Hidden Markov Models (HMMs), Inference, and Learning
+
+- Markov property, latent states, observations, initial/transition/emission probabilities, and categorical HMMs;
+- likelihood (forward algorithm), decoding (Viterbi), and learning (Baum–Welch / expectation-maximization);
+- forward-backward derivations, smoothed state and transition posteriors, expected-count M-step, and a reproducible five-day weather/umbrella example;
+- real-time filtering versus retrospective smoothing, and marginal state probabilities versus a globally most probable state sequence;
+- Dynamax/JAX **occasionally dishonest casino**: fair versus loaded dice, simulation, vectorization, marginal log likelihood, and visualization of hidden states;
+- MAP parameter learning with Dirichlet priors and sticky transitions, full-batch GD, minibatch SGD, Adam learning-rate tuning, EM, and label switching.
+
+**Session structure:**
+
+- [Main PCW notebook](notebooks/22_hidden_markov_models.ipynb) — all five questions, polished LLM dialogue with LaTeX, NumPy Baum–Welch exercise, student reflection, and companion links.
+- [Casino inference notebook](notebooks/22_casino_hmm_inference.ipynb) — Q2–3, filtering, smoothing, Viterbi.
+- [Casino learning notebook](notebooks/22_casino_hmm_learning.ipynb) — Q4–5, parameter estimation and optimizer comparison.
+- [Standalone Python script](src/session22_hidden_markov_models.py) — weather demo and both casino tutorials, in one script.
+
+**Run in an isolated environment (Python 3.10+):**
+
+```bash
+python -m pip install -r requirements-session22.txt
+python src/session22_hidden_markov_models.py
+python src/session22_hidden_markov_models.py --quick --no-show
+python src/session22_hidden_markov_models.py --section weather --no-show
+```
+
+The optional Session 22 requirements avoid adding Dynamax's separate JAX/TFP dependencies to every earlier session. The full learning tutorial generates five sequences of 5,000 rolls and runs 500 epochs/iterations per method. `--quick` is a functionality check only, not a convergence benchmark.
+
+**Sources and reproducibility:** supplied Session 22 PCW and two Colab PDF exports (1 December 2026); upstream [Dynamax inference](https://github.com/probml/dynamax/blob/main/docs/notebooks/hmm/casino_hmm_inference.ipynb) and [learning](https://github.com/probml/dynamax/blob/main/docs/notebooks/hmm/casino_hmm_learning.ipynb) notebooks, retained under their [MIT license](notebooks/22_dynamax_LICENSE.txt). The companion notebooks retain the source exercises with outputs cleared, rather than claim to be the original student's executed files. The inference PDF reported marginal log likelihood -524.68; the learning PDF lacked final curves and fitted parameter outputs. No missing outputs are invented. Rerun the notebooks for results.
+
 **Gap:** Sessions 10–12 and 14 are intentionally deferred. Financial and supplementary SVR scores are not reported because they were not run in the source PCW.
 
 ## Setup
