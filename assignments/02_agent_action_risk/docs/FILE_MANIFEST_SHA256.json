@@ -1,0 +1,92 @@
+[
+  {
+    "path": ".gitignore",
+    "bytes": 149,
+    "sha256": "b4634036082183d5e9c1e76cc32a9f58f39264d1773adaa2169486b9f848c306"
+  },
+  {
+    "path": "CS156_Assignment2.ipynb",
+    "bytes": 171494,
+    "sha256": "ea5160df1d30d76230659f6791bc3cd67837ba8fc5d8a79a83fdb51360c4e024"
+  },
+  {
+    "path": "README.md",
+    "bytes": 5234,
+    "sha256": "e8003a7d64805663856f0792ca90ee8667c91a5d9a684957c9a1c21c1376727a"
+  },
+  {
+    "path": "data/personal_github_actions.jsonl",
+    "bytes": 59005,
+    "sha256": "735e446773dce8fa5c068c956be75018ca949283f14e335a708b99921ddd2fbb"
+  },
+  {
+    "path": "docs/Data_Provenance_and_Limitations.md",
+    "bytes": 2618,
+    "sha256": "e3d68bdbe26802c2fff9b9073fa18892c63246194bb982ef87656bc89106d3b4"
+  },
+  {
+    "path": "docs/Development_Log_Iterations_1_to_5.md",
+    "bytes": 19108,
+    "sha256": "4fe5f29a08adcc659f0d4f5389c93ff3b2dd44785c5551e41e0bd716eadd6dd5"
+  },
+  {
+    "path": "figures/iteration5_validation_pr_confusion.png",
+    "bytes": 385803,
+    "sha256": "cb5ee9839fe809a888bc68d34f3aedaba4385dc8df50d85b0ccdb772f5b36d04"
+  },
+  {
+    "path": "figures/personal_pair_similarity.png",
+    "bytes": 27682,
+    "sha256": "4eafe5fb771023ff456a95bdc8ebbc0a5417029407cddc599a4ac3cdef590e12"
+  },
+  {
+    "path": "figures/pipeline_diagram.png",
+    "bytes": 56615,
+    "sha256": "dda1b7bd77dd635656513882640a8011d1acbcb2a7e83b6d7a24651700450e20"
+  },
+  {
+    "path": "figures/pipeline_diagram.svg",
+    "bytes": 3182,
+    "sha256": "bc491dbe3f159aeb4e4c4ed142f09e0cfa7183c8aababe01517436805c1ff800"
+  },
+  {
+    "path": "notebooks/Iteration3_Quick_Mode_Executed.ipynb",
+    "bytes": 312345,
+    "sha256": "06add77dd5383d2d63b5549c165e8521e0dbd73bbf7ed3e36ea85c8941c337e7"
+  },
+  {
+    "path": "notebooks/Iteration5_Full_Budget_Reproducibility_Source.ipynb",
+    "bytes": 108395,
+    "sha256": "dd701fadf6cfb9c9f6855966bff5191c31b1cfe8cbbae8f961b437f87f169782"
+  },
+  {
+    "path": "reports/Final_Submission_Print_Export.pdf",
+    "bytes": 790141,
+    "sha256": "6959b0ac9fbfa49632007f835210782b25b706d9cab5f1cf9d06a5c87051dd94"
+  },
+  {
+    "path": "reports/Iteration4_Kaggle_Executed.pdf",
+    "bytes": 584126,
+    "sha256": "c59ad92b79553687776866842bd695175c2ad568127b106a8a3e031a30c094df"
+  },
+  {
+    "path": "reports/Iteration5_Kaggle_Executed.pdf",
+    "bytes": 544125,
+    "sha256": "649721a8e8050ce142c9f73f4655fa4ac7a3d2a6eca6fbcaaf344a8a9512716c"
+  },
+  {
+    "path": "requirements.txt",
+    "bytes": 46,
+    "sha256": "034f291506029a4190a84784423dbebe86662e04cafd7000985c5b4cabffaffa"
+  },
+  {
+    "path": "results/validation_AP_iteration4_vs_iteration5.csv",
+    "bytes": 639,
+    "sha256": "c4b52390e48f0b7fa025a1916ce4ea8c01f9e06b47c6ed85d10c97afc4bb38ae"
+  },
+  {
+    "path": "results/validation_operating_points.csv",
+    "bytes": 156,
+    "sha256": "93a43dbf0b9d8cdbaf0a5d864976e86427aba616bbf738e0294e4945b94e609e"
+  }
+]

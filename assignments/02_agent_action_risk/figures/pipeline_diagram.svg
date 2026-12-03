@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="350" viewBox="0 0 1440 350">
+<rect width="1440" height="350" rx="24" fill="#EEEAE2"/>
+<rect x="22" y="22" width="1396" height="306" rx="18" fill="#FAF8F3" stroke="#CFC9BD" stroke-width="2"/>
+<text x="58" y="79" font-family="DejaVu Sans, sans-serif" font-size="23" font-weight="bold" fill="#1A1B1C">FROM PERSONAL TASKS TO A TESTED RISK CLASSIFIER</text>
+<text x="58" y="113" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#696A65">A shared authorization question links the small personal dataset to a larger synthetic training study.</text>
+<rect x="58" y="149" width="292" height="137" rx="17" fill="#DBE8E6" stroke="#8FAAA4"/>
+<text x="78" y="190" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="bold" fill="#213E3A">01  Gather examples</text>
+<text x="78" y="225" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#334B49">GitHub development tasks</text>
+<text x="78" y="250" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#334B49">and Toolcall Guard records</text>
+<path d="M 355 216 L 393 216" stroke="#B64032" stroke-width="4" stroke-linecap="round"/><path d="M 385 207 L 397 216 L 385 225" fill="none" stroke="#B64032" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="402" y="149" width="292" height="137" rx="17" fill="#F4E5D6" stroke="#DDBCA8"/>
+<text x="422" y="190" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="bold" fill="#633D2C">02  Prepare inputs</text>
+<text x="422" y="225" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#624B40">User request, policy, tool call</text>
+<text x="422" y="250" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#624B40">and family-disjoint splits</text>
+<path d="M 698 216 L 736 216" stroke="#B64032" stroke-width="4" stroke-linecap="round"/><path d="M 728 207 L 740 216 L 728 225" fill="none" stroke="#B64032" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="746" y="149" width="292" height="137" rx="17" fill="#DDE7D9" stroke="#A3B69D"/>
+<text x="766" y="190" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="bold" fill="#284B42">03  Train models</text>
+<text x="766" y="225" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#3A5D54">TF-IDF, MiniLM, SetFit</text>
+<text x="766" y="250" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#3A5D54">and a paired ranking loss</text>
+<path d="M 1042 216 L 1080 216" stroke="#B64032" stroke-width="4" stroke-linecap="round"/><path d="M 1072 207 L 1084 216 L 1072 225" fill="none" stroke="#B64032" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1090" y="149" width="292" height="137" rx="17" fill="#E5E2EF" stroke="#B4AEC8"/>
+<text x="1110" y="190" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="bold" fill="#49425F">04  Check results</text>
+<text x="1110" y="225" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#4B475C">AP, unsafe recall, false alarms</text>
+<text x="1110" y="250" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#4B475C">and matched-family ranking</text>
+</svg>
