@@ -1,0 +1,9 @@
+# GPU weights and downloaded models are not committed
+cs156_a2_outputs/
+checkpoints/
+*.safetensors
+*.pt
+*.pkl
+*.bin
+.ipynb_checkpoints/
+__pycache__/

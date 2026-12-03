@@ -1,0 +1,6 @@
+condition,iteration4_AP_validation,iteration5_AP_validation,delta,source
+E1_TFIDF_LogisticRegression,0.6986,0.6986,0.0,Executed Kaggle exported validation notebooks; summarized to 4 decimals
+E2_Frozen_MiniLM,0.5649,0.5649,0.0,Executed Kaggle exported validation notebooks; summarized to 4 decimals
+E3_Standard_SetFit,0.5801,0.6201,0.04,Executed Kaggle exported validation notebooks; summarized to 4 decimals
+E3b_BCE_Continuation,0.6996,0.7196,0.02,Executed Kaggle exported validation notebooks; summarized to 4 decimals
+E4_Pairwise_Ranking,0.6896,0.7157,0.0261,Executed Kaggle exported validation notebooks; summarized to 4 decimals
