@@ -1,0 +1,19 @@
+# Proposed isolated reproduction environment (Python 3.10 or 3.11).
+# Full execution has not been verified.
+# Historical environment: https://github.com/phlippe/uvadlc_notebooks/blob/master/dl2023_jax_gpu.yml
+numpy==1.26.4
+jax==0.4.35
+jaxlib==0.4.35
+flax==0.10.2
+optax==0.2.4
+chex==0.1.88
+orbax-checkpoint==0.10.2
+torch==2.5.1
+torchvision==0.20.1
+tensorboard>=2.11,<3
+matplotlib>=3.7,<4
+seaborn>=0.12,<1
+tqdm>=4.64,<5
+pillow>=9,<12
+ipykernel>=6,<7
+flaxmodels @ git+https://github.com/matthias-wright/flaxmodels.git

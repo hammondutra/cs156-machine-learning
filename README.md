@@ -275,6 +275,33 @@ The optional Session 22 requirements avoid adding Dynamax's separate JAX/TFP dep
 
 **Sources and reproducibility:** supplied Session 22 PCW and two Colab PDF exports (1 December 2026); upstream [Dynamax inference](https://github.com/probml/dynamax/blob/main/docs/notebooks/hmm/casino_hmm_inference.ipynb) and [learning](https://github.com/probml/dynamax/blob/main/docs/notebooks/hmm/casino_hmm_learning.ipynb) notebooks, retained under their [MIT license](notebooks/22_dynamax_LICENSE.txt). The companion notebooks retain the source exercises with outputs cleared, rather than claim to be the original student's executed files. The inference PDF reported marginal log likelihood -524.68; the learning PDF lacked final curves and fitted parameter outputs. No missing outputs are invented. Rerun the notebooks for results.
 
+### Session 24 — Transformers, Attention, and Large Language Models
+
+- language modeling, tokenization, embeddings, positional information, pretraining versus inference;
+- scaled dot-product attention, query/key/value projections, multi-head attention, causal versus bidirectional masks, and softmax versus ReLU;
+- encoder blocks, residual Jacobians, LayerNorm, RMSNorm, and activation/probabilistic self-normalization;
+- JAX/Flax attention, encoder, sinusoidal positional encodings, warmup/cosine decay, Adam, and gradient clipping;
+- sequence reversal and CIFAR-100 set anomaly detection with frozen ResNet-34 features; permutation equivariance;
+- BERT (encoder-only, MLM and original NSP) versus GPT (decoder-only, next-token prediction), and critique of common oversimplifications.
+
+**Session structure:**
+
+- [Main PCW notebook](notebooks/24_transformers_language_models.ipynb) — Q1–4, edited LLM discussion, mathematical derivations, and numerical checks.
+- [JAX tutorial companion](notebooks/24_transformers_mhattention_jax.ipynb) — original tutorial adapted for portability, both experiments, outputs cleared.
+- [Standalone Python script](src/session24_transformers_language_models.py) — PCW checks and tutorial in one script.
+
+**Run in an isolated Python 3.10/3.11 environment:**
+
+```bash
+python -m pip install -r requirements-session24.txt
+python src/session24_transformers_language_models.py
+python src/session24_transformers_language_models.py --quick --no-show
+```
+
+Full mode downloads checkpoints, CIFAR-100 and ResNet weights (GPU recommended; missing checkpoints trigger training). Quick mode skips downloads and both experiments but runs component tests. Cache defaults to `~/.cache/cs156/session24`; override with `CS156_SESSION24_CACHE`. The separate requirements file proposes older JAX/Flax pins to avoid the observed removed tracing API; full compatibility and execution have not been verified here.
+
+**Sources and reproducibility:** Session 24 PCW questions and discussion (8 December 2026); [Phillip Lippe's JAX Tutorial 6](https://github.com/phlippe/uvadlc_notebooks/blob/master/docs/tutorial_notebooks/JAX/tutorial6/Transformers_and_MHAttention.ipynb), [rendered tutorial](https://uvadlc-notebooks.readthedocs.io/en/latest/tutorial_notebooks/JAX/tutorial6/Transformers_and_MHAttention.html), retained under its [MIT license](notebooks/24_uvadlc_LICENSE.txt). Upstream scores: reversal validation/test **100%/100%**; anomaly train/validation/test **98.37%/94.50%/94.66%**. These are original author results, not newly executed student scores. The student's executed Colab was unavailable; no output is fabricated. Companion removes inline installations and notebook-only magics, makes cache paths portable, and guards empty mistake visualization. Original relative figure links may require the rendered tutorial. References: [Raschka (2023)](https://sebastianraschka.com/blog/2023/self-attention-from-scratch.html), [Vaswani et al. (2017)](https://arxiv.org/abs/1706.03762), [Devlin et al. (2018)](https://arxiv.org/abs/1810.04805).
+
 **Gap:** Sessions 10–12 and 14 are intentionally deferred. Financial and supplementary SVR scores are not reported because they were not run in the source PCW.
 
 ## Setup
